@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1906 825" role="img" aria-labelledby="title desc">
+  <title id="title">LUME modular wordmark</title>
+  <desc id="desc">Vector reconstruction of the LUME logo with modular E and orange square accent.</desc>
+  <defs>
+    <style>
+      .logo { fill: #FF8A00; }
+      .pixel {
+        fill: #FF8A00;
+        animation: pixel-blink 1.8s step-end infinite;
+      }
+      @keyframes pixel-blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- L -->
+  <path class="logo" d="M182 194 H235 V519 H438 V570 H182 Z"/>
+
+  <!-- U -->
+  <path class="logo" d="
+    M529 194 H582 V421
+    C582 490 628 523 684 523
+    C740 523 786 490 786 421
+    V194 H839 V421
+    C839 527 767 579 684 579
+    C601 579 529 527 529 421
+    Z"/>
+
+  <!-- M -->
+  <path class="logo" d="
+    M986 194 H1040
+    L1168 406
+    L1292 194 H1345
+    V570 H1292
+    V292 L1181 482
+    H1155
+    L1040 292
+    V570 H986
+    Z"/>
+
+  <!-- Modular E -->
+  <rect class="logo" x="1464" y="194" width="281" height="51" rx="6"/>
+  <rect class="logo" x="1464" y="357" width="167" height="51" rx="6"/>
+  <rect class="logo" x="1464" y="520" width="281" height="51" rx="6"/>
+
+  <!-- Orange pixel (blinking) -->
+  <rect class="pixel" x="1693" y="357" width="53" height="51" rx="4"/>
+</svg>
